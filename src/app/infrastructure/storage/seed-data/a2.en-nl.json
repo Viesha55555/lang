@@ -1328,5 +1328,77 @@
     "sourceText": "it has been busier",
     "targetText": "het is drukker geweest",
     "topicId": "past-tense"
+  },
+  {
+    "id": "a2-0272-a-funny",
+    "sourceText": "a funny conversation",
+    "targetText": "een grappig gesprek",
+    "topicId": "basic-communication"
+  },
+  {
+    "id": "a2-0273-to-make",
+    "sourceText": "to make jokes",
+    "targetText": "grapjes maken",
+    "topicId": "basic-communication"
+  },
+  {
+    "id": "a2-0274-to-try",
+    "sourceText": "to try to do something",
+    "targetText": "iets proberen te doen",
+    "topicId": "basic-communication"
+  },
+  {
+    "id": "a2-0275-nothing-special",
+    "sourceText": "nothing special",
+    "targetText": "niets bijzonders",
+    "topicId": "daily-life"
+  },
+  {
+    "id": "a2-0276-nothing-special",
+    "sourceText": "nothing special happened",
+    "targetText": "er gebeurde niets bijzonders",
+    "topicId": "daily-life"
+  },
+  {
+    "id": "a2-0277-in-real",
+    "sourceText": "in real life",
+    "targetText": "in het echte leven",
+    "topicId": "daily-life"
+  },
+  {
+    "id": "a2-0278-to-have",
+    "sourceText": "to have nothing planned",
+    "targetText": "niets gepland hebben",
+    "topicId": "daily-life"
+  },
+  {
+    "id": "a2-0279-to-have",
+    "sourceText": "to have no plans yet",
+    "targetText": "nog geen plannen hebben",
+    "topicId": "daily-life"
+  },
+  {
+    "id": "a2-0280-kruidnoten",
+    "sourceText": "small Dutch spiced cookies",
+    "targetText": "kruidnoten",
+    "topicId": "food-and-drink"
+  },
+  {
+    "id": "a2-0281-training-session",
+    "sourceText": "training session",
+    "targetText": "de training",
+    "topicId": "hobbies-and-free-time"
+  },
+  {
+    "id": "a2-0282-to-train",
+    "sourceText": "to train / work out",
+    "targetText": "trainen",
+    "topicId": "hobbies-and-free-time"
+  },
+  {
+    "id": "a2-0283-free-of",
+    "sourceText": "free of charge",
+    "targetText": "gratis",
+    "topicId": "shopping-and-paying"
   }
 ]

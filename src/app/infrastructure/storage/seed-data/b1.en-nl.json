@@ -1060,5 +1060,59 @@
     "acceptedAnswers": [
       "wij hadden de film al gezien"
     ]
+  },
+  {
+    "id": "b1-0177-except-that",
+    "sourceText": "except that",
+    "targetText": "behalve dat",
+    "topicId": "basic-communication"
+  },
+  {
+    "id": "b1-0178-everyone-who",
+    "sourceText": "everyone who",
+    "targetText": "iedereen die",
+    "topicId": "basic-communication"
+  },
+  {
+    "id": "b1-0179-among-other",
+    "sourceText": "among other things",
+    "targetText": "onder andere",
+    "topicId": "basic-communication"
+  },
+  {
+    "id": "b1-0180-the-fact",
+    "sourceText": "the fact that",
+    "targetText": "het feit dat",
+    "topicId": "opinions-and-discussion"
+  },
+  {
+    "id": "b1-0181-virtual",
+    "sourceText": "virtual",
+    "targetText": "virtueel",
+    "topicId": "work-and-learning"
+  },
+  {
+    "id": "b1-0182-to-renovate",
+    "sourceText": "to renovate a house",
+    "targetText": "een huis renoveren",
+    "topicId": "home-renovation"
+  },
+  {
+    "id": "b1-0183-to-do",
+    "sourceText": "to do dips",
+    "targetText": "dips doen",
+    "topicId": "hobbies-and-free-time"
+  },
+  {
+    "id": "b1-0184-to-finish",
+    "sourceText": "to finish a game",
+    "targetText": "het spel uitspelen",
+    "topicId": "hobbies-and-free-time"
+  },
+  {
+    "id": "b1-0185-completed-(a",
+    "sourceText": "completed (a game)",
+    "targetText": "uitgespeeld",
+    "topicId": "hobbies-and-free-time"
   }
 ]
