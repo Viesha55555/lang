@@ -1114,5 +1114,71 @@
     "sourceText": "completed (a game)",
     "targetText": "uitgespeeld",
     "topicId": "hobbies-and-free-time"
+  },
+  {
+    "id": "b1-0186-volunteer",
+    "sourceText": "volunteer",
+    "targetText": "de vrijwilliger",
+    "topicId": "work-and-learning"
+  },
+  {
+    "id": "b1-0187-queue",
+    "sourceText": "queue",
+    "targetText": "de rij",
+    "topicId": "shopping-and-paying"
+  },
+  {
+    "id": "b1-0188-short-theatrical-performance",
+    "sourceText": "short theatrical performance",
+    "targetText": "het toneelstukje",
+    "topicId": "hobbies-and-free-time"
+  },
+  {
+    "id": "b1-0189-group-company",
+    "sourceText": "group / company",
+    "targetText": "het gezelschap",
+    "topicId": "hobbies-and-free-time"
+  },
+  {
+    "id": "b1-0190-association-club",
+    "sourceText": "association / club",
+    "targetText": "de vereniging",
+    "topicId": "hobbies-and-free-time"
+  },
+  {
+    "id": "b1-0191-choir",
+    "sourceText": "choir",
+    "targetText": "het koor",
+    "topicId": "hobbies-and-free-time"
+  },
+  {
+    "id": "b1-0192-to-perform-as-an-extra",
+    "sourceText": "to perform as an extra",
+    "targetText": "figureren",
+    "topicId": "hobbies-and-free-time"
+  },
+  {
+    "id": "b1-0193-to-buzz-bubble-with-activity",
+    "sourceText": "to buzz / bubble with activity",
+    "targetText": "bruisen",
+    "topicId": "common-adjectives"
+  },
+  {
+    "id": "b1-0194-to-walk-through-keep-walking",
+    "sourceText": "to walk through / keep walking",
+    "targetText": "doorlopen",
+    "topicId": "travel-and-directions"
+  },
+  {
+    "id": "b1-0195-wished",
+    "sourceText": "wished",
+    "targetText": "gewenst",
+    "topicId": "common-adjectives"
+  },
+  {
+    "id": "b1-0196-involved",
+    "sourceText": "involved",
+    "targetText": "betrokken",
+    "topicId": "opinions-and-discussion"
   }
 ]
